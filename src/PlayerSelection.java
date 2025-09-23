@@ -128,7 +128,7 @@ public class PlayerSelection {
                 System.out.println("Position: Playmaker");
 
             default:
-                System.out.println("Player position not known");
+                System.out.println("Player position not known f");
         }
 
 
